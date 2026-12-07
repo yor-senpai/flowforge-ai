@@ -1,0 +1,17 @@
+node_modules
+dist
+.DS_Store
+*.log
+*.local
+*.tsbuildinfo
+.env
+.env.*
+android/.gradle
+android/build
+android/app/build
+android/local.properties
+android/captures
+releases/*.apk
+*.jks
+*.keystore
+!gradle/wrapper/gradle-wrapper.jar
